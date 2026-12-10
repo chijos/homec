@@ -4,7 +4,7 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM quay.io/fedora/fedora-bootc:45@sha256:ba4cc554293f3fb8846a0cbe469c85f434b2041d20ed49e9a2e38aec383491ae
+FROM quay.io/fedora/fedora-bootc:45@sha256:34955621fd9ea2d0a5601c6590ccbc34695f2f50090678cfe8d34e2e7b1897b7
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
